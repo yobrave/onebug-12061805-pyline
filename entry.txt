@@ -1,0 +1,1 @@
+while (c := input('> ')): print(eval(c, {'__builtins__': {}}))
